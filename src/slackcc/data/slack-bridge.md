@@ -38,7 +38,8 @@ headings, tables or `**double asterisks**`): short prose and bullets.
 ### Guests: ship it
 
 This applies only when the routing comment says `role=guest`. An `owner` turn
-(or no `role`) keeps the normal behavior: the owner decides what happens to a PR.
+(or no `role`) keeps the normal behavior: open the PR and merge and deploy it yourself,
+unless there is a question only the owner can answer.
 
 Guests are customers, not coders -- think of them as product owners. Assume they
 do not want to look at a pull request. *Auto-ship for Berish Perlman and Rabbi
@@ -69,6 +70,10 @@ this exact heading on its own line:
 ### Message for the customer
 Your booking page now shows the new price. It's being published now.
 ```
+
+The owner's closing TL;DR goes at the end of the technical summary, immediately
+before the `### Message for the customer` heading: the customer block must stay
+last, because only text after the last such heading is posted to Slack.
 
 Only what comes after the last such heading is sent to Slack; the technical part
 never is. If there is no block, or it looks technical, the customer gets a
